@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - MindBot AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- BOTÓN DARK -->
+<button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+
+<!-- HEADER -->
+<header class="header">
+    <h1>MindBot AI</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="acerca.html">Acerca</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="plan.html">Plan</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<!-- SECCIÓN CONTACTO -->
+<section>
+    <h2>Contáctanos</h2>
+    <p>¿Tienes dudas o necesitas ayuda? Escríbenos 👇</p>
+
+    <div class="contact-container">
+        <input type="text" placeholder="Tu nombre">
+        <input type="email" placeholder="Tu correo">
+        <textarea placeholder="Escribe tu mensaje..."></textarea>
+        <button class="btn" onclick="enviarMensaje()">Enviar mensaje</button>
+    </div>
+
+    <div class="contact-info">
+        <p>📧 Email: mindbot@email.com</p>
+        <p>📞 Teléfono: +51 999 999 999</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -8,85 +8,127 @@
 </head>
 <body>
 
-<header>
+<!-- BOTONES -->
+<button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
+<button class="chat-toggle" onclick="toggleChat()">💬</button>
+
+<!-- HEADER -->
+<header class="header">
     <h1>MindBot AI</h1>
     <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#acerca">Acerca</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#plan">Plan</a>
-        <a href="#contacto">Contacto</a>
+        <a href="index.html">Inicio</a>
+        <a href="acerca.html">Acerca</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="plan.html">Plan</a>
+        <a href="contacto.html">Contacto</a>
     </nav>
-        <button class="dark-btn" onclick="toggleDarkMode()">🌙</button>
-
 </header>
 
-<section id="inicio" class="hero">
+<!-- HERO -->
+<section class="hero">
     <h2>Tu bienestar emocional, 24/7</h2>
-    <p>Asistencia psicológica preventiva con Inteligencia Artificial</p>
-    <button onclick="saludo()">Probar demo</button>
+    <p>Asistencia psicológica inteligente con Inteligencia Artificial</p>
+    <button onclick="saludo()" class="btn">Probar demo</button>
 </section>
 
-<section id="acerca">
-    <h2>Acerca de MindBot AI</h2>
+<!-- SOBRE -->
+<section>
+    <h2>¿Qué es MindBot AI?</h2>
     <p>
-        MindBot AI es una plataforma de asistencia psicológica preventiva basada en un chatbot inteligente.
-        Ofrece soporte emocional, ejercicios de meditación guiada y detección de estrés mediante análisis
-        de texto y voz en tiempo real.
+        Plataforma de apoyo emocional basada en IA que brinda acompañamiento
+        inmediato, confidencial y accesible en cualquier momento.
     </p>
 </section>
 
-<section id="servicios">
-    <h2>Servicios</h2>
+<!-- SERVICIOS -->
+<section>
+    <h2>Nuestros Servicios</h2>
+
     <div class="cards">
         <div class="card">
-            <h3>Chat emocional</h3>
-            <p>Conversaciones inteligentes para apoyo emocional inmediato.</p>
+            <h3>💬 Chat emocional</h3>
+            <p>Habla con nuestra IA en cualquier momento.</p>
         </div>
+
         <div class="card">
-            <h3>Meditación guiada</h3>
-            <p>Ejercicios para reducir el estrés y mejorar tu bienestar.</p>
+            <h3>🧘 Meditación guiada</h3>
+            <p>Reduce el estrés con ejercicios prácticos.</p>
         </div>
+
         <div class="card">
-            <h3>Análisis de estrés</h3>
-            <p>Evaluación en tiempo real mediante IA.</p>
+            <h3>📊 Análisis emocional</h3>
+            <p>Detectamos tu estado emocional en tiempo real.</p>
         </div>
     </div>
 </section>
 
-<section id="plan">
-    <h2>Plan de Negocio</h2>
+<!-- CÓMO FUNCIONA -->
+<section>
+    <h2>¿Cómo funciona?</h2>
 
-    <h3>Misión</h3>
-    <p>Brindar apoyo emocional accesible mediante tecnología innovadora.</p>
+    <div class="cards">
+        <div class="card">
+            <h3>1️⃣ Escribe</h3>
+            <p>Cuéntale a MindBot cómo te sientes.</p>
+        </div>
 
-    <h3>Visión</h3>
-    <p>Ser la plataforma líder en salud mental preventiva en Latinoamérica.</p>
+        <div class="card">
+            <h3>2️⃣ Analiza</h3>
+            <p>La IA interpreta tus emociones.</p>
+        </div>
 
-    <h3>FODA</h3>
-    <ul>
-        <li><b>Fortalezas:</b> Tecnología innovadora, acceso 24/7</li>
-        <li><b>Oportunidades:</b> Crecimiento de la salud digital</li>
-        <li><b>Debilidades:</b> Confianza del usuario en IA</li>
-        <li><b>Amenazas:</b> Competencia en apps de bienestar</li>
-    </ul>
-
-    <h3>Objetivo SMART</h3>
-    <p>Alcanzar 1000 usuarios activos en los primeros 6 meses.</p>
-
+        <div class="card">
+            <h3>3️⃣ Responde</h3>
+            <p>Recibes apoyo emocional inmediato.</p>
+        </div>
+    </div>
 </section>
 
-<section id="contacto">
-    <h2>Contacto</h2>
-    <p>Email: mindbot@email.com</p>
+<!-- BENEFICIOS -->
+<section>
+    <h2>¿Por qué elegirnos?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>⏱ 24/7</h3>
+            <p>Disponible todo el tiempo.</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Confidencial</h3>
+            <p>Tus datos son privados.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Rápido</h3>
+            <p>Respuestas inmediatas.</p>
+        </div>
+    </div>
 </section>
 
+<!-- CTA -->
+<section class="hero">
+    <h2>Empieza ahora</h2>
+    <p>Tu bienestar emocional está a un clic</p>
+    <button class="btn" onclick="toggleChat()">Hablar con MindBot</button>
+</section>
+
+<!-- FOOTER -->
 <footer>
-    <p>© 2026 MindBot AI</p>
+    <p>© 2026 MindBot AI | Plataforma de apoyo emocional con IA</p>
 </footer>
+
+<!-- CHAT -->
+<div class="chat-container">
+    <div id="chat-box" class="chat-box"></div>
+
+    <div class="chat-input">
+        <input type="text" id="user-input" placeholder="Escribe tu mensaje...">
+        <button onclick="sendMessage()">Enviar</button>
+    </div>
+</div>
 
 <script src="script.js"></script>
 
 </body>
-
 </html>
